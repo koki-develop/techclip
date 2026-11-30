@@ -25,7 +25,7 @@ Tool versions are managed by mise (see `mise.toml`): Hugo 0.159.1.
 
 ### Automated News Pipeline
 
-The CI workflow (`.github/workflows/posts.yml`) runs at 02:00, 08:00, 14:00, 20:00 JST and executes a 4-stage pipeline using Claude Code skills:
+The CI workflow (`.github/workflows/posts.yml`) runs at 05:15 and 17:15 JST and executes a 4-stage pipeline using Claude Code skills:
 
 1. **Collect** (`/collect-news`) — Searches for tech news across 6 categories (AI, Security, Cloud, Programming Languages, OSS, Other), deduplicates against the last 7 days, and saves topic files
 2. **Summarize** (`/summarize-news`) — Reads full articles for each topic and writes a detailed Hugo post (runs in parallel per topic)
